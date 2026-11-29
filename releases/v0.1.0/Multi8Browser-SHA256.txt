@@ -1,3 +1,0 @@
-31e8f7c6edf0a2fccf5b55366fe85e7ee76c99c4855483e1bcd35bd13fed1ab6  Multi8Browser-Setup.exe
-b3585c8d63873897145cd9adae269c90fc2731324e800b8c969e2ef42dd14f18  Multi8Browser.apk
-cf0a8868c5befa8bddf2aebe3ae36eae9ff2ea8480a8016b252504afb2b975bb  Multi8Browser-source.zip

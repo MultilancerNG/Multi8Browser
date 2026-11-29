@@ -1,9 +1,0 @@
-Help me publish my Multi8Browser download website at https://browser.multi8.space. I have attached Multi8Browser-Cloudflare.zip, a prepared Cloudflare Workers deployment bundle.
-
-1. Check whether the Cloudflare integration can access my multi8.space zone and deploy Workers. If it needs authorization, guide me through Cloudflare’s sign-in and consent screens. Keep passwords and API tokens out of chat.
-
-2. Check existing DNS records and Workers custom-domain assignments for browser.multi8.space. If the hostname is already in use, show me what owns it and ask before replacing anything. Keep changes scoped to this hostname and its download-site Worker. Keep the team workspace private.
-
-3. Deploy the attached bundle as the multi8browser-downloads Worker. Its wrangler.jsonc specifies browser.multi8.space as the custom domain. Let Cloudflare provision DNS and the HTTPS certificate. The Worker serves the Windows installer from packaged chunks, so use the whole bundle. If the integration only manages DNS, give me the exact dashboard or Wrangler steps to complete the deployment and explain where to run them.
-
-4. Verify public DNS, HTTPS, the homepage, the installation guide, and the Windows and Android downloads. Check both installers against the published SHA-256 checksums. Confirm that /downloads/Multi8Browser-source.zip returns 404. Report the live URL and verification results. If anything is pending, tell me exactly what remains.
