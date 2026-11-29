@@ -1,0 +1,6 @@
+VIProductVersion "0.1.0.0"
+VIAddVersionKey "ProductName" "Multi8Browser"
+VIAddVersionKey "ProductVersion" "0.1.0"
+VIAddVersionKey "FileVersion" "0.1.0"
+VIAddVersionKey "FileDescription" "Multi8Browser desktop"
+VIAddVersionKey "LegalCopyright" "Multi8Browser contributors"

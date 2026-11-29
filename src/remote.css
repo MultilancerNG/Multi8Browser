@@ -1,0 +1,271 @@
+.m8-remote {
+  padding: 0;
+  width: min(1080px, 94vw);
+  max-width: 100vw;
+  max-height: 94dvh;
+  overflow: auto;
+  color: #1d2233;
+  background: #fff;
+  border: 1px solid #d8dce6;
+  border-radius: 14px;
+  box-shadow: 0 20px 100px #19203345;
+  font-family: inherit;
+}
+.m8-remote::backdrop {
+  background: #141a30aa;
+}
+.m8-remote-head,
+.m8-remote-controls,
+.m8-remote-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+}
+.m8-remote-head h2 {
+  font-size: 17px;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.m8-remote-head small,
+.m8-remote-foot {
+  color: #505a6b;
+  font-size: 12px;
+}
+.m8-remote-lock {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #5640a7;
+  background: #f1ecff;
+}
+.m8-remote button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid #dbe0e7;
+  border-radius: 7px;
+  color: #333d4e;
+  padding: 7px 10px;
+  min-height: 34px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.m8-remote button:hover {
+  background: #f3f2fa;
+}
+.m8-remote button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.m8-remote-head .m8-end {
+  margin-left: auto;
+  color: #ab344a;
+  flex-shrink: 0;
+}
+.m8-remote-controls {
+  justify-content: space-between;
+  padding-block: 8px;
+  border-block: 1px solid #dbe0e7;
+}
+.m8-remote-controls > div,
+.m8-remote-input > div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.m8-remote-controls button {
+  width: 36px;
+  border-color: transparent;
+}
+.m8-remote-stage {
+  background: #f3f4f8;
+  text-align: center;
+  overflow: auto;
+  max-height: 66dvh;
+  display: block;
+  overscroll-behavior: contain;
+}
+.m8-remote-stage img {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 66dvh;
+  margin: auto;
+  user-select: none;
+}
+.m8-remote-stage.actual-size img {
+  width: 1280px;
+  height: 800px;
+  max-width: none;
+  max-height: none;
+  touch-action: pan-x pan-y;
+}
+.m8-remote-stage img:focus-visible {
+  outline: 3px solid #7558d6;
+  outline-offset: -3px;
+}
+.m8-screen-state {
+  padding: 48px 20px;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+}
+.m8-remote-foot {
+  display: block;
+  line-height: 1.5;
+  padding: 10px 18px;
+}
+.m8-remote-input {
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 13px;
+  padding-block: 9px;
+}
+.m8-remote-input input {
+  border: 1px solid #ccd2dd;
+  border-radius: 6px;
+  min-width: 0;
+  padding: 9px;
+  font: inherit;
+}
+@media (max-width: 680px) {
+  .m8-remote {
+    width: 100vw;
+    border-radius: 10px;
+    max-height: 96dvh;
+  }
+  .m8-remote-head,
+  .m8-remote-controls,
+  .m8-remote-input {
+    padding-inline: 10px;
+    gap: 7px;
+  }
+  .m8-remote button {
+    min-height: 44px;
+  }
+  .m8-remote-controls button {
+    width: 44px;
+  }
+  .m8-remote-controls > div {
+    gap: 0;
+  }
+  .m8-remote-input label {
+    width: 100%;
+  }
+  .m8-remote-input input {
+    width: min(48vw, 220px);
+    font-size: 16px;
+  }
+  .m8-remote-foot {
+    padding: 9px 12px;
+  }
+  .m8-remote-head h2 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 350px) {
+  .m8-remote-controls button {
+    width: 37px;
+  }
+}
+html[data-theme='dark'] .m8-remote {
+  background: #111824;
+  color: #ecf2fa;
+  border-color: #394456;
+  color-scheme: dark;
+}
+html[data-theme='dark'] .m8-remote button {
+  background: #1c2636;
+  color: #e2e8f4;
+  border-color: #3c495d;
+}
+html[data-theme='dark'] .m8-remote-controls button {
+  border-color: transparent;
+}
+html[data-theme='dark'] .m8-remote-head .m8-end {
+  color: #ffa8b1;
+}
+html[data-theme='dark'] .m8-remote-controls {
+  border-color: #384456;
+}
+html[data-theme='dark'] .m8-remote button:hover {
+  background: #29384e;
+}
+html[data-theme='dark'] .m8-remote-input input {
+  background: #0b111a;
+  color: #ecf2fa;
+  border-color: #465266;
+}
+html[data-theme='dark'] .m8-remote-head small,
+html[data-theme='dark'] .m8-remote-foot {
+  color: #adb9c8;
+}
+html[data-theme='dark'] .m8-remote-stage {
+  background: #080d15;
+}
+html[data-theme='dark'] .m8-remote-lock {
+  background: #1a3d35;
+  color: #8af2bd;
+}
+.m8-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 18px 12px;
+}
+.m8-address label {
+  font-size: 13px;
+  color: #485468;
+}
+.m8-address input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid #c8cfdb;
+  background: white;
+  color: #212739;
+  padding: 8px 11px;
+  border-radius: 7px;
+}
+.m8-action-error {
+  color: #9e263f;
+  margin: 10px 18px 0;
+  font-size: 14px;
+}
+html[data-theme='dark'] .m8-address label {
+  color: #bdc7d4;
+}
+html[data-theme='dark'] .m8-address input {
+  border-color: #465266;
+  background: #0b111a;
+  color: #ecf2fa;
+}
+html[data-theme='dark'] .m8-action-error {
+  color: #ffa8b1;
+}
+@media (max-width: 680px) {
+  .m8-address {
+    padding: 3px 10px 9px;
+    gap: 6px;
+  }
+  .m8-address input {
+    font-size: 16px;
+    height: 44px;
+  }
+  .m8-address button {
+    min-width: 44px;
+  }
+}
+.m8-remote-stage:not(.actual-size) img[data-control='true'] {
+  touch-action: pinch-zoom;
+}

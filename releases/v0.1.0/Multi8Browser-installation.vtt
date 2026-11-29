@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:02.929
+Start with the Windows installer
+for a local demo,
+
+00:00:02.929 --> 00:00:05.952
+or join your team’s workspace
+from Windows or Android.
+
+00:00:06.182 --> 00:00:09.412
+You’ll find both installers
+and their checksums in Downloads.
+
+00:00:09.932 --> 00:00:14.739
+On 64-bit Windows 10 or 11,
+make sure Edge or Chrome is installed.
+
+00:00:14.969 --> 00:00:18.148
+Download the setup file.
+This installer is unsigned.
+
+00:00:18.148 --> 00:00:23.417
+Compare its SHA-256 hash with the published
+checksum before opening it.
+
+00:00:23.647 --> 00:00:27.809
+When they match, run the installer under
+your Windows account and choose Install.
+
+00:00:28.329 --> 00:00:30.353
+Open Multi8Browser from Start.
+
+00:00:30.353 --> 00:00:33.320
+Choose Try local demo
+to explore on this computer.
+
+00:00:33.550 --> 00:00:38.136
+In Browser profiles, launch a sample profile
+and sign in to the sample notebook.
+
+00:00:38.366 --> 00:00:42.639
+End the session, then launch the same
+profile again to see the saved sign-in.
+
+00:00:43.159 --> 00:00:48.790
+For a shared workspace, ask your
+administrator for the team’s HTTPS address.
+
+00:00:49.020 --> 00:00:51.876
+Enter it in the Windows launcher,
+choose Connect,
+
+00:00:51.876 --> 00:00:53.872
+and sign in with your workspace account.
+
+00:00:54.102 --> 00:00:55.842
+Hosting the workspace yourself?
+
+00:00:55.842 --> 00:00:59.896
+Follow the guide to configure a reachable
+hostname and a trusted certificate.
+
+00:00:59.896 --> 00:01:01.242
+Keep the host online.
+
+00:01:01.762 --> 00:01:05.947
+On Android 8 or later, update
+Android System WebView or Chrome.
+
+00:01:06.177 --> 00:01:11.460
+Download the APK, verify its checksum,
+and open it in Android’s package installer.
+
+00:01:11.690 --> 00:01:14.410
+This release uses a development signing key.
+
+00:01:14.410 --> 00:01:17.552
+An in-place update requires
+the same signing identity.
+
+00:01:18.072 --> 00:01:22.410
+Open Multi8Browser and enter
+your team’s HTTPS address,
+
+00:01:22.410 --> 00:01:24.450
+or paste a private invitation link.
+
+00:01:24.680 --> 00:01:27.234
+Tap Open workspace and confirm the hostname.
+
+00:01:27.234 --> 00:01:30.107
+Sign in, or finish setting up
+your invited account.
+
+00:01:30.337 --> 00:01:33.871
+Open Browser profiles to find the profiles
+your team has shared with you.
+

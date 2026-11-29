@@ -1,0 +1,34 @@
+Multi8Browser | Installation walkthrough
+Scene script for HeyGen
+
+Use a landscape 16:9 canvas and English narration. Pronounce Multi8Browser as “Multi Eight Browser.”
+
+1. Install Multi8Browser
+Show the Multi8Browser Downloads section with the Windows and Android options.
+
+Start with the Windows installer for a local demo, or join your team’s workspace from Windows or Android. You’ll find both installers and their checksums in Downloads.
+
+2. Install on Windows
+Show the Windows download, the SHA-256 checksum link, then the released setup window with its Install button.
+
+On 64-bit Windows 10 or 11, make sure Edge or Chrome is installed. Download the setup file. This installer is unsigned. Compare its SHA-256 hash with the published checksum before opening it. When they match, run the installer under your Windows account and choose Install.
+
+3. Try a local profile
+Show Try local demo in the Windows launcher and the Launch button in Browser profiles.
+
+Open Multi8Browser from Start. Choose Try local demo to explore on this computer. In Browser profiles, launch a sample profile and sign in to the sample notebook. End the session, then launch the same profile again to see the saved sign-in.
+
+4. Join a team workspace
+Show the Windows launcher’s HTTPS workspace address field and Connect button. Keep addresses and account details private.
+
+For a shared workspace, ask your administrator for the team’s HTTPS address. Enter it in the Windows launcher, choose Connect, and sign in with your workspace account. Hosting the workspace yourself? Follow the guide to configure a reachable hostname and a trusted certificate. Keep the host online.
+
+5. Install on Android
+Show the Android download and the Connect Android section of the installation guide.
+
+On Android 8 or later, update Android System WebView or Chrome. Download the APK, verify its checksum, and open it in Android’s package installer. This release uses a development signing key. An in-place update requires the same signing identity.
+
+6. Connect your phone
+Show the mobile profile library after sign-in. Keep invitation links and team identifiers off screen.
+
+Open Multi8Browser and enter your team’s HTTPS address, or paste a private invitation link. Tap Open workspace and confirm the hostname. Sign in, or finish setting up your invited account. Open Browser profiles to find the profiles your team has shared with you.
